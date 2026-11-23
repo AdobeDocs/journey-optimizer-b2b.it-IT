@@ -23,9 +23,9 @@ topic_v2:
   - id: df401a2a-327d-468c-a5e4-b7b7ccd071a0
     internal-label: Data integration
 autotag-review: '2026-09-29T00:00:00.000Z'
-source-git-commit: 801025ee02617d56fc8ab933b59385bca38f5097
+source-git-commit: ddeb4c1a777efa3449470a32784065a14eb6e7d1
 workflow-type: tm+mt
-source-wordcount: '4845'
+source-wordcount: '4862'
 ht-degree: 6%
 ---
 
@@ -388,6 +388,12 @@ Ogni record descrive un evento web, e-mail o altro evento attività supportato a
 
 ### Annullamento iscrizione e-mail (`directMarketing.emailUnsubscribed`)
 
+Gli eventi di annullamento dell&#39;iscrizione e-mail hanno origine in [!DNL Adobe Marketo Engage] e sono stati importati in [!DNL Journey Optimizer B2B Edition].
+
+>[!NOTE]
+>
+>Per questo evento, `_experience.journeyOrchestration.stepEvents.journeyID` e `_experience.journeyOrchestration.stepEvents.nodeID` sono sempre vuoti.
+
 | Nome campo | Relazione | Cosa ti dice |
 |------------|-------------|-------------|
 | `_id` | ID record | Identificatore dell’attività. |
@@ -404,8 +410,8 @@ Ogni record descrive un evento web, e-mail o altro evento attività supportato a
 | `directMarketing.mailingKey.sourceKey` |  | Identificatore completo del contenuto e-mail. |
 | `directMarketing.mailingName` |  | Nome mailing. |
 | `directMarketing.email` |  | Indirizzo e-mail. |
-| `_experience.journeyOrchestration.stepEvents.journeyID` | Corrisponde a `AJOB2B-1_5_4-person_journey` (`_id`) | ID percorso (se attribuito). |
-| `_experience.journeyOrchestration.stepEvents.nodeID` | Corrisponde a `AJOB2B-1_5_4-person_journey_node` (`_id`) | ID nodo percorso (se attribuito). |
+| `_experience.journeyOrchestration.stepEvents.journeyID` |  | Sempre vuoto per gli eventi di annullamento dell’abbonamento e-mail. |
+| `_experience.journeyOrchestration.stepEvents.nodeID` |  | Sempre vuoto per gli eventi di annullamento dell’abbonamento e-mail. |
 
 ### E-mail aperta (`directMarketing.emailOpened`)
 
