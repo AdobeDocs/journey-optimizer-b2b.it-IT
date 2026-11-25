@@ -18,7 +18,7 @@ level_v2:
     internal-label: Beginner
 autotag-review: 2026-03-30T21:37:51.618Z
 TQID: https://experienceleague.adobe.com/e1CT6SECzRUs4GDSIVB4okY7rvhXaedeec0k27r-6aA
-source-git-commit: 0ce0bd0bae3557e780ec960f5e01b3ee9a57100d
+source-git-commit: 81b4844bc7b333baaa2218639a542fefd512102f
 workflow-type: tm+mt
 source-wordcount: '1454'
 ht-degree: 5%
@@ -33,7 +33,7 @@ In un mercato B2B, più individui di solito prendono decisioni di acquisto. Tali
 
 ## Competenze del pubblico
 
-Utilizza [le abilità del pubblico per gli account B2B e le persone](../agents/audience-agent-b2b.md) per generare un modello di ruolo del gruppo di acquisto dal rilevamento dell&#39;intento di prime parti e dalla mappatura della persona. Nel flusso guidato, puoi identificare gli utenti tipo collegati a un prodotto, esaminare le mappature tra ruoli e utenti tipo consigliate dall’intelligenza artificiale e perfezionare il modello con un linguaggio naturale prima di pubblicarlo.
+Utilizza [le abilità del pubblico per gli account B2B e le persone](../agents/audience-skills-b2b.md) per generare un modello di ruolo del gruppo di acquisto dal rilevamento dell&#39;intento di prime parti e dalla mappatura della persona. Nel flusso guidato, puoi identificare gli utenti tipo collegati a un prodotto, esaminare le mappature tra ruoli e utenti tipo consigliate dall’intelligenza artificiale e perfezionare il modello con un linguaggio naturale prima di pubblicarlo.
 
 **Richieste da provare:**
 
