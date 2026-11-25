@@ -50,7 +50,7 @@ Per gli identificatori di abilità di ricerca, creazione e regole e le relative 
 * [Indicazioni per la creazione del Percorso](#journey-creation-skills): prepara una bozza e rivedi una bozza prima della creazione.
 * [Indicazioni sull&#39;osservabilità dei Percorsi](#journey-observability-skills): porre domande su come gli account e le persone passano da un percorso attivo all&#39;altro.
 
-Per istruzioni sull&#39;apertura dell&#39;app e l&#39;avvio delle conversazioni, utilizzare la [Guida all&#39;interfaccia di Collaborator](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide){target="_blank"}.
+Per istruzioni sull&#39;apertura dell&#39;app e l&#39;avvio delle conversazioni, utilizzare la [Guida all&#39;interfaccia di Collaborator](https://experienceleague.adobe.com/it/docs/coworker/content/chat/ui-guide){target="_blank"}.
 
 ## abilità di creazione percorso {#journey-creation-skills}
 

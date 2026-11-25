@@ -43,7 +43,7 @@ Trovare percorsi di conti e persone esistenti, creare nuovi percorsi di bozze o 
 
 [!DNL Coworker] rispetta le [autorizzazioni prodotto](../admin/user-management.md#b2b-product-permissions) esistenti della tua organizzazione. È possibile eseguire solo le azioni che sono già consentite. Gli amministratori controllano quando si dispone dell&#39;accesso in scrittura. Per i requisiti di accesso, vedere [Abilitare l&#39;accesso AI](../ai-coworker/enable-ai-access.md).
 
-[!DNL Coworker] funziona nell&#39;ecosistema Adobe, non solo in [!DNL Journey Optimizer B2B Edition]. Per informazioni sulle funzionalità più ampie, vedere [Panoramica di Adobe CX Enterprise Coworker Chat](https://experienceleague.adobe.com/en/docs/coworker/content/chat/overview){target="_blank"}. Per istruzioni sull&#39;apertura dell&#39;app e l&#39;avvio delle conversazioni, utilizzare la [Guida all&#39;interfaccia di Collaborator](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide){target="_blank"}.
+[!DNL Coworker] funziona nell&#39;ecosistema Adobe, non solo in [!DNL Journey Optimizer B2B Edition]. Per informazioni sulle funzionalità più ampie, vedere [Panoramica di Adobe CX Enterprise Coworker Chat](https://experienceleague.adobe.com/it/docs/coworker/content/chat/overview){target="_blank"}. Per istruzioni sull&#39;apertura dell&#39;app e l&#39;avvio delle conversazioni, utilizzare la [Guida all&#39;interfaccia di Collaborator](https://experienceleague.adobe.com/it/docs/coworker/content/chat/ui-guide){target="_blank"}.
 
 ## abilità percorso {#skills}
 

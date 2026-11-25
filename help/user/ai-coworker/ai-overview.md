@@ -58,7 +58,7 @@ Utilizza l&#39;interfaccia dell&#39;app [!DNL CX Enterprise Coworker] per tutti 
 
 Per le attività di percorso supportate, i requisiti di approvazione e i flussi di lavoro di esempio, vedere [Collaboratore in Adobe Journey Optimizer B2B Edition](../agents/coworker-overview.md).
 
-Per istruzioni su come aprire l&#39;app, avviare le conversazioni e utilizzare le funzionalità di chat, vedere la [guida all&#39;interfaccia di CX Coworker](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide){target="_blank"}.
+Per istruzioni su come aprire l&#39;app, avviare le conversazioni e utilizzare le funzionalità di chat, vedere la [guida all&#39;interfaccia di CX Coworker](https://experienceleague.adobe.com/it/docs/coworker/content/chat/ui-guide){target="_blank"}.
 
 Considera il tipo di richiesta di informazioni necessario prima di inviare una query di chat [!DNL Coworker].
 
@@ -117,4 +117,4 @@ Con una conoscenza generale della chat di [!DNL Coworker], procedere all&#39;att
 
 * [Abilita accesso alle funzionalità AI](./enable-ai-access.md)
 * [Guida alle domande](./question-guidance.md)
-* [Guida all’interfaccia di CX Coworker](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide){target="_blank"}
+* [Guida all’interfaccia di CX Coworker](https://experienceleague.adobe.com/it/docs/coworker/content/chat/ui-guide){target="_blank"}
