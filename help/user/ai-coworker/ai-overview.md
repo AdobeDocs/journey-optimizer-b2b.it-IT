@@ -31,9 +31,9 @@ topic_v2:
     internal-label: Insights
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: c2d3ba94927361f7695e901ef9071bdd4ded8f7d
+source-git-commit: 81b4844bc7b333baaa2218639a542fefd512102f
 workflow-type: tm+mt
-source-wordcount: '858'
+source-wordcount: '895'
 ht-degree: 7%
 ---
 # Funzionalità di intelligenza artificiale in Journey Optimizer B2B Edition
@@ -54,9 +54,11 @@ Utilizza le funzionalità di intelligenza artificiale in [!DNL Adobe Journey Opt
 
 ## Usa l&#39;app [!DNL Coworker] {#coworker-app}
 
-Utilizza l&#39;interfaccia dell&#39;app [!DNL CX Enterprise Coworker] per tutti i flussi di lavoro di chat diversi dalla generazione di contenuti. Poni le tue domande sul prodotto, esplora le informazioni operative e utilizza [abilità di percorso](../agents/journey-agent.md) e [abilità di pubblico per account B2B e persone](../agents/audience-agent-b2b.md). La generazione dei contenuti rimane disponibile in [!DNL Journey Optimizer B2B Edition].
+Utilizza l&#39;interfaccia dell&#39;app [!DNL CX Enterprise Coworker] per tutti i flussi di lavoro di chat diversi dalla generazione di contenuti. Poni le tue domande sul prodotto, esplora le informazioni operative e utilizza [abilità di percorso](../agents/journey-skills.md) e [abilità di pubblico per account B2B e persone](../agents/audience-skills-b2b.md). La generazione dei contenuti rimane disponibile in [!DNL Journey Optimizer B2B Edition].
 
-Per istruzioni su come aprire l&#39;app, avviare le conversazioni e utilizzare le funzionalità di chat, vedere la [guida all&#39;interfaccia di CX Coworker](https://experienceleague.adobe.com/it/docs/coworker/content/chat/ui-guide){target="_blank"}.
+Per le attività di percorso supportate, i requisiti di approvazione e i flussi di lavoro di esempio, vedere [Collaboratore in Adobe Journey Optimizer B2B Edition](../agents/coworker-overview.md).
+
+Per istruzioni su come aprire l&#39;app, avviare le conversazioni e utilizzare le funzionalità di chat, vedere la [guida all&#39;interfaccia di CX Coworker](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide){target="_blank"}.
 
 Considera il tipo di richiesta di informazioni necessario prima di inviare una query di chat [!DNL Coworker].
 
@@ -78,7 +80,7 @@ _Informazioni operative_ fa riferimento alle risposte che [!DNL Coworker] genera
 * Quanti tipi di pubblico dell’account non sono mai stati utilizzati in alcun percorso?
 * Quali percorsi attivi utilizzano l&#39;interesse della soluzione _x_?
 
-Puoi porre a [!DNL Coworker] domande sulle tue informazioni operative nei seguenti domini:
+Nella tabella seguente vengono descritte le domande relative agli approfondimenti operativi, non tutte le funzionalità di [!DNL Coworker]. La creazione e la modifica del percorso sono [flussi di lavoro percorsi per le abilità](../agents/coworker-overview.md#skills) separati. Questi flussi di lavoro supportano percorsi di account e persone, con modifiche applicate alle bozze salvate.
 
 | Dominio | Metadati supportati | Metadati non supportati |
 | --- | --- | --- |
@@ -115,4 +117,4 @@ Con una conoscenza generale della chat di [!DNL Coworker], procedere all&#39;att
 
 * [Abilita accesso alle funzionalità AI](./enable-ai-access.md)
 * [Guida alle domande](./question-guidance.md)
-* [Guida all’interfaccia di CX Coworker](https://experienceleague.adobe.com/it/docs/coworker/content/chat/ui-guide){target="_blank"}
+* [Guida all’interfaccia di CX Coworker](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide){target="_blank"}
