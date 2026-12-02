@@ -31,20 +31,28 @@ topic_v2:
     internal-label: Insights
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 21fbce544faf291ad01a3301a9981add95442097
+source-git-commit: 33d5362f38ad8230c124c787ec99f70ce63447c4
 workflow-type: tm+mt
-source-wordcount: '526'
-ht-degree: 15%
+source-wordcount: '605'
+ht-degree: 9%
 ---
 # Dashboard di coinvolgimento web
 
-Il dashboard del coinvolgimento web fornisce visibilità sul modo in cui i visitatori web interagiscono con i contenuti chiave. Segmenta i dati tra i settori e le aree geografiche degli account per aiutarti a comprendere le tendenze di coinvolgimento. Utilizza questa dashboard per supportare il processo decisionale strategico presentando modelli di comportamento web che informano la strategia dei contenuti e il targeting degli account.
+Utilizza il dashboard di coinvolgimento Web in [!DNL Adobe Journey Optimizer B2B Edition] per comprendere in che modo i visitatori interagiscono con le tue pagine Web. Esamina le visualizzazioni di pagina, la condivisione di visualizzazioni da visitatori noti e sconosciuti e l’attività per area geografica dell’account e settore.
 
 Per accedere al _dashboard di Web Engagement_, seleziona l&#39;elemento **[!UICONTROL Dashboard]** nell&#39;area di navigazione a sinistra. Quindi seleziona la scheda **[!UICONTROL Coinvolgimento Web]** nella parte superiore della pagina.
 
 ![Dashboard di coinvolgimento Web](./assets/web-engagement-dashboard.png){width="700" zoomable="yes"}
 
-## Filtrare i dati
+## Popolazione dashboard {#dashboard-population}
+
+La dashboard conta le visualizzazioni di pagina, comprese le visualizzazioni ripetute dallo stesso visitatore. I totali delle visualizzazioni di pagina sono conteggi di attività, non di visitatori univoci. Le percentuali di visitatori noti e sconosciuti rappresentano la condivisione di visualizzazioni di pagina di ogni gruppo.
+
+I grafici per area e settore dell&#39;account richiedono un&#39;associazione account attiva. Potrebbero non includere tutte le visualizzazioni mostrate in [Visualizzazioni pagine principali](#top-page-views).
+
+A differenza del dashboard [Panoramica coinvolgimento](./engagement-dashboard.md), che conta account distinti, gruppi di acquisto e persone con attività corrispondente, questo dashboard misura il volume delle attività Web. I due dashboard misurano diversi aspetti del coinvolgimento, pertanto i relativi totali non sono direttamente confrontabili.
+
+## Filtrare i dati {#filter-data}
 
 Fai clic sull&#39;icona _Filtro_ ( ![Icona Filtro](../assets/do-not-localize/icon-filter.svg) ) in alto a sinistra per filtrare i dati visualizzati utilizzando uno dei seguenti attributi:
 
@@ -54,7 +62,7 @@ Fai clic sull&#39;icona _Filtro_ ( ![Icona Filtro](../assets/do-not-localize/ico
 
 ![Filtra i dati visualizzati per attributi](./assets/web-engagement-dashboard-filters-dialog.png){width="500"}
 
-Selezionare tutti i valori per ogni attributo che si desidera utilizzare per filtrare i dati e fare clic su **[!UICONTROL Applica]**.
+Select tutti i valori per ogni attributo che si desidera utilizzare per filtrare i dati e fare clic su **[!UICONTROL Applica]**.
 
 ## [!UICONTROL Visualizzazioni pagina principali] {#top-page-views}
 
@@ -63,12 +71,12 @@ Selezionare tutti i valori per ogni attributo che si desidera utilizzare per fil
 >title="Visualizzazioni pagina principali"
 >abstract="Pagine visualizzate più di frequente sul sito web, che consentono di individuare i contenuti che generano più traffico."
 
-Questa tabella mostra le 10 pagine web più visualizzate, per aiutarti a identificare quale contenuto risuona di più con i visitatori. I dati includono:
+Questa tabella mostra le prime 10 pagine web più visualizzate, per aiutarti a identificare quale contenuto è più popolare tra i visitatori. I dati includono:
 
 | Colonna | Descrizione |
 | ------ | ----------- |
 | Nome pagina | Nome o titolo della pagina web. |
-| Visualizzazioni totali | Il numero totale di volte in cui la pagina è stata visualizzata. |
+| Visualizzazioni totali | Il numero totale di volte in cui la pagina è stata visualizzata, incluse le visualizzazioni ripetute dallo stesso visitatore. |
 | Visitatori noti (%) | La percentuale di visualizzazioni di pagina attribuite a visitatori noti (identificati). |
 | Visitatori sconosciuti (%) | La percentuale di visualizzazioni di pagina attribuite a visitatori sconosciuti (anonimi). |
 
@@ -79,9 +87,9 @@ Questa tabella mostra le 10 pagine web più visualizzate, per aiutarti a identif
 >[!CONTEXTUALHELP]
 >id="ajo-b2b_web_engagement_page_views_by_region"
 >title="Visualizzazioni pagina per area geografica dell’account"
->abstract="Distribuzione dei visitatori web segmentata per area geografica degli account associati."
+>abstract="I conteggi delle visualizzazioni di pagina per area geografica degli account associati attivamente."
 
-Questa visualizzazione mostra i conteggi dei visitatori segmentati per regione dell’account. Illustra le variazioni del traffico web nelle diverse aree geografiche e consente di adattare contenuti e campagne a tipi di pubblico regionali. Passa il puntatore del mouse su una barra nel grafico per visualizzare i dettagli, tra cui:
+Questa visualizzazione mostra i conteggi delle visualizzazioni di pagina per area conto per le visualizzazioni con un’associazione di account attiva. Utilizzala per confrontare le attività web tra aree geografiche. Passa il puntatore del mouse su una barra del grafico per visualizzare i dettagli seguenti:
 
 * Nome dell’area del conto
 * Numero di visualizzazioni di pagina
@@ -93,16 +101,16 @@ Questa visualizzazione mostra i conteggi dei visitatori segmentati per regione d
 >[!CONTEXTUALHELP]
 >id="ajo-b2b_web_engagement_page_views_by_industry"
 >title="Visualizzazioni pagina per settore account"
->abstract="Distribuzione dei visitatori web segmentata in base alla classificazione di settore degli account associati."
+>abstract="I conteggi delle visualizzazioni di pagina in base alla classificazione di settore degli account associati attivamente."
 
-Questa visualizzazione mostra i conteggi dei visitatori segmentati per settore dell’account. Utilizza questo grafico per comprendere le differenze del traffico web tra i diversi settori, consentendoti di sviluppare strategie di contenuto specifiche per il settore. Passa il puntatore del mouse su una barra nel grafico per visualizzare i dettagli, tra cui:
+Questa visualizzazione mostra i conteggi delle visualizzazioni di pagina per settore di account per le visualizzazioni con un’associazione di account attiva. Utilizzala per confrontare le attività web tra i vari settori. Passa il puntatore del mouse su una barra del grafico per visualizzare i dettagli seguenti:
 
 * Nome del settore dell’account
 * Numero di visualizzazioni di pagina
 
 ![Visualizzazioni pagina per settore account](./assets/web-engagement-dashboard-page-views-by-account-industry.png){width="500" zoomable="yes"}
 
-## Coinvolgi i dati
+## Coinvolgi i dati {#engage-with-data}
 
 Per interagire con i dati, utilizzare _Altro_ (**...**) menu in alto a destra di ogni grafico e scegli **[!UICONTROL Visualizza altro]** per visualizzare dati e approfondimenti estesi.
 
