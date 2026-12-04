@@ -35,16 +35,23 @@ level_v2:
 topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 21fbce544faf291ad01a3301a9981add95442097
+source-git-commit: d6d06ea60fad744b200e8c6ab19c16efe8a23d24
 workflow-type: tm+mt
-source-wordcount: '415'
-ht-degree: 1%
+source-wordcount: '429'
+ht-degree: 0%
 ---
 # Consenso alla messaggistica canale
 
 Adobe Journey Optimizer B2B Edition legge le preferenze di consenso per persona memorizzate nei profili Adobe Experience Platform XDM e le applica al momento della consegna dei messaggi, come parte dei [controlli di governance](../admin/governance.md) dell&#39;app. Le persone che hanno rinunciato a un canale sono escluse dalla consegna prima che il contenuto venga inviato dal canale o dal provider di messaggistica a valle.
 
 Le sezioni seguenti descrivono come Journey Optimizer B2B Edition valuta il consenso al momento dell’invio dei messaggi per ogni canale supportato.
+
+>[!NOTE]
+>
+>Al momento Journey Optimizer B2B Edition non supporta le seguenti funzioni relative al consenso:
+>
+>* Criteri di consenso di AEP
+>* Attributi di marketing preferiti (`consents.marketing.preferred`)
 
 ## E-mail {#email}
 
@@ -58,6 +65,7 @@ Considera quanto segue per il consenso e-mail:
 
 * Le persone che hanno rinunciato a livello globale all’e-mail possono ricevere e-mail contrassegnate come operative.
 * Preferenze a livello di abbonamento non supportate.
+* Se utilizzi anche un&#39;istanza di Marketo Engage di produzione, consulta [Allineare le rinunce e-mail con Marketo Engage](./opt-out-alignment.md).
 
 Per esaminare l&#39;attività di annullamento dell&#39;iscrizione per le e-mail inviate, vedere il [Rapporto sulle prestazioni delle e-mail](../dashboards/email-performance-dashboard.md).
 
@@ -92,10 +100,3 @@ Considera quanto segue per il consenso WhatsApp:
 * Se il valore dell&#39;attributo WhatsApp globale (`consents.marketing.whatsApp.val`) è presente, viene utilizzato per la valutazione del consenso.
 * Se il valore dell’attributo globale non è presente ma è presente una voce specifica del mittente, per la valutazione del consenso viene utilizzata la voce specifica del mittente.
 * Se non è presente alcun valore per nessuno degli attributi, la persona viene considerata esclusa.
-
-## Non supportato {#not-supported}
-
-Le seguenti funzioni relative al consenso non sono attualmente supportate in Journey Optimizer B2B Edition:
-
-* Criteri di consenso di AEP
-* Attributi di marketing preferiti (`consents.marketing.preferred`)
