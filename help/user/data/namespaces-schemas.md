@@ -79,7 +79,7 @@ Con una console per sviluppatori Experience Platform e la configurazione di [!DN
 
 ### Eseguire gli script
 
-Dopo aver impostato i valori dell&#39;ambiente, utilizzare l&#39;interfaccia [!DNL Postman] per eseguire lo script per la creazione degli spazi dei nomi e degli schemi. Selezionare la cartella principale dell&#39;utilità di generazione automatica, quindi selezionare **[!DNL Run]** nell&#39;intestazione superiore.
+Dopo aver impostato i valori dell&#39;ambiente, utilizzare l&#39;interfaccia [!DNL Postman] per eseguire lo script per la creazione degli spazi dei nomi e degli schemi. Select la cartella principale dell&#39;utilità di generazione automatica, quindi selezionare **[!DNL Run]** nell&#39;intestazione superiore.
 
 ![Cartella principale del generatore di spazi dei nomi e schemi nell&#39;interfaccia utente di Postman](./assets/namespaces-schemas-postman-root-folder.png){width="500" zoomable="yes"}
 
