@@ -1,6 +1,6 @@
 ---
 title: Crea gruppi di acquisto
-description: Crea gruppi di acquisto automatizzati selezionando gli interessi della soluzione e i tipi di pubblico dell’account per percorsi di account mirati in Journey Optimizer B2B edition.
+description: Crea gruppi di acquisto automatizzati selezionando gli interessi della soluzione e i tipi di pubblico dell’account per percorsi di account mirati in Journey Optimizer B2B Edition.
 feature: Buying Groups
 role: User
 exl-id: 60d0a5f3-cd12-4c36-bdc4-c37c4913ac0a
@@ -20,13 +20,11 @@ level_v2:
     internal-label: Beginner
 autotag-review: 2026-03-30T21:45:20.382Z
 TQID: https://experienceleague.adobe.com/qHzxSCz9m5JzAbc6g0v2y5m4nXs7O2-TALzA-PjA3GE
-source-git-commit: 9baf03a1ddc1733385b0398ffadde8f548c431cc
+source-git-commit: 77228c1dddcf4a22335b3c5725e996e40c61a9cd
 workflow-type: tm+mt
-source-wordcount: 281
+source-wordcount: '281'
 ht-degree: 3%
-
 ---
-
 # Creare gruppi acquisti
 
 Una volta creato, il gruppo di acquisto è disponibile per l&#39;utilizzo in un percorso di account tramite l&#39;[interesse per la soluzione](./solution-interests.md).
@@ -47,9 +45,9 @@ La prima pagina fornisce indicazioni sui prerequisiti/componenti necessari per l
 
 ## Componenti
 
-1. Seleziona ciascun componente da utilizzare:
+1. Select ogni componente che desideri utilizzare:
 
-   * **[!UICONTROL Interesse soluzione]** - Selezionare l&#39;interesse della soluzione dall&#39;elenco.
+   * **[!UICONTROL Interesse soluzione]** - Select l&#39;interesse della soluzione dall&#39;elenco.
 
    * **[!UICONTROL Pubblico account]** - Fare clic su # e selezionare un pubblico account dall&#39;elenco.
 
@@ -81,4 +79,4 @@ Remove a member of the buying group.
 
 ## Video dimostrativo
 
->[!VIDEO](https://video.tv.adobe.com/v/3451769/?captions=ita&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3509254/?learn=on)
