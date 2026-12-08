@@ -1,6 +1,6 @@
 ---
-title: Seleziona eventi e campi esperienza
-description: Seleziona i campi e gli eventi di Experience Platform per attivare il decisioning in tempo reale nei percorsi in base al comportamento del cliente.
+title: Campi ed eventi esperienza Select
+description: Eventi e campi di Select Experience Platform per attivare decisioni in tempo reale nei percorsi in base al comportamento del cliente.
 feature: Setup, Integrations
 role: Admin
 solution: Journey Optimizer B2B Edition, Experience Platform
@@ -26,12 +26,12 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: b5346fc612e8664b7ddbbf40f07789d0c4069117
+source-git-commit: 1d739148fbf05e510451628fe49892c016211d1b
 workflow-type: tm+mt
-source-wordcount: '1639'
+source-wordcount: '1650'
 ht-degree: 12%
 ---
-# Seleziona eventi e campi esperienza
+# Campi ed eventi esperienza Select
 
 Gli amministratori possono selezionare [Eventi esperienza](https://experienceleague.adobe.com/it/docs/experience-platform/xdm/classes/experienceevent){target="_blank"} specifici di Adobe Experience Platform (AEP) e i campi associati nello schema di unione degli eventi esperienza. Dopo la selezione, gli utenti possono configurare le regole di decisione per ascoltare tali eventi esperienza al fine di abilitare azioni di campagna dinamiche e mirate basate su dati di eventi in tempo quasi reale.
 
@@ -69,7 +69,7 @@ Quando selezioni gli eventi per soddisfare gli obiettivi organizzativi, consider
 
 >[!NOTE]
 >
->Quando si selezionano i campi XDM per _[!UICONTROL Standard]_, _[!UICONTROL Relazionale]_ o _[!UICONTROL Eventi]_, sono supportati solo i tipi di dati di base (stringa, numero intero, doppio e booleano). Array e oggetti non consentiti.
+>Quando si selezionano i campi XDM per _[!UICONTROL Standard]_, _[!UICONTROL Relazionale]_ o _[!UICONTROL Eventi]_, sono supportati solo i tipi di dati scalari. Matrici, mappe e oggetti non sono consentiti. Per i tipi di dati supportati e i relativi limiti di valore, vedere [Tipi di campi supportati e limiti](./xdm-field-management.md#field-types-limits).
 
 >[!ENDSHADEBOX]
 
@@ -97,7 +97,7 @@ Immetti il testo nel campo _[!UICONTROL Ricerca]_ per filtrare gli eventi visual
 
 Per rendere disponibile un evento esperienza per un nodo _Ascolta un evento_ in un percorso, selezionare l&#39;evento e i campi supportati.
 
-1. Fai clic su **[!UICONTROL Seleziona evento esperienza]** in alto a destra.
+1. Fai clic su **[!UICONTROL Evento esperienza Select]** in alto a destra.
 
    Viene visualizzata la pagina dei dettagli dell’evento. Da questa pagina, puoi scegliere il tipo di evento e i campi.
 
@@ -105,25 +105,25 @@ Per rendere disponibile un evento esperienza per un nodo _Ascolta un evento_ in 
 
 1. Scegli il tipo di evento.
 
-   * Fare clic su **[!UICONTROL Seleziona tipo di evento]**.
+   * Fai clic su **[!UICONTROL Tipo di evento Select]**.
 
    * Nella finestra di dialogo, scegli il tipo di evento.
 
      Utilizza il campo _[!UICONTROL Ricerca]_ per filtrare l&#39;elenco visualizzato in base al nome. Utilizza il cursore **[!UICONTROL Mostra solo campi selezionati]** per rivedere le selezioni correnti.
 
-     ![Finestra di dialogo Seleziona tipo di evento](./assets/configurations-xdm-classes-select-event-type-dialog.png){width="450" zoomable="yes"}
+     ![Finestra di dialogo del tipo di evento Select](./assets/configurations-xdm-classes-select-event-type-dialog.png){width="450" zoomable="yes"}
 
    * Fai clic su **[!UICONTROL Seleziona]**.
 
 1. Scegli uno o più campi per il tipo di evento.
 
-   * Fare clic su **[!UICONTROL Seleziona campi]**.
+   * Fare clic su **[!UICONTROL Campi Select]**.
 
    * Nella finestra di dialogo, seleziona i campi che desideri utilizzare come vincoli per gli eventi corrispondenti.
 
      Utilizza il campo _[!UICONTROL Ricerca]_ per filtrare l&#39;elenco visualizzato in base al nome. Utilizza il cursore **[!UICONTROL Mostra solo campi selezionati]** per rivedere le selezioni correnti.
 
-     ![Finestra di dialogo Seleziona campi](./assets/configurations-xdm-classes-select-fields-dialog.png){width="450" zoomable="yes"}
+     ![Finestra di dialogo dei campi di Select](./assets/configurations-xdm-classes-select-fields-dialog.png){width="450" zoomable="yes"}
 
    * Fai clic su **[!UICONTROL Seleziona]**.
 
@@ -139,11 +139,11 @@ Per modificare i campi, modifica i dettagli dell’evento.
 
    ![Fare clic sull&#39;icona Altro](./assets/configurations-xdm-classes-events-more-menu.png){width="500" zoomable="yes"}
 
-1. Fai clic su **[!UICONTROL Modifica campi]** per aprire la finestra di dialogo _[!UICONTROL Seleziona campi]_ e aggiungere altri campi.
+1. Fai clic su **[!UICONTROL Modifica campi]** per aprire la finestra di dialogo _[!UICONTROL Campi Select]_ e aggiungere altri campi.
 
    Non puoi rimuovere i campi precedentemente selezionati dopo la pubblicazione di un percorso che utilizza questo evento.
 
-1. Fai clic su **[!UICONTROL Seleziona]** per salvare le selezioni.
+1. Fai clic su **[!UICONTROL Select]** per salvare le selezioni.
 
 ### Rimuovere un evento {#remove-an-event}
 

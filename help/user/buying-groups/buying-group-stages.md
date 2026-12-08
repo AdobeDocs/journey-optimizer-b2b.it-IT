@@ -26,7 +26,7 @@ level_v2:
 topic_v2:
   - id: d9b663ab-b785-4c49-8fc3-d3dda520c908
     internal-label: Automated decisioning
-source-git-commit: 21fbce544faf291ad01a3301a9981add95442097
+source-git-commit: 77228c1dddcf4a22335b3c5725e996e40c61a9cd
 workflow-type: tm+mt
 source-wordcount: '2326'
 ht-degree: 2%
@@ -113,7 +113,7 @@ Le regole di transizione determinano il modo in cui un gruppo di acquisto può s
 
    Quando imposti le opzioni, sono disponibili alcune protezioni e messaggi incorporati per evitare errori di logica nel flusso. Puoi fare clic su _[!UICONTROL Annulla]_ per chiudere la finestra di dialogo e tornare alla scheda _[!UICONTROL Stadi]_ senza apportare modifiche.
 
-1. Nella sezione _[!UICONTROL Seleziona fase]_, indicare le fasi iniziale e finale per il flusso:
+1. Nella sezione _[!UICONTROL Select stage]_, indicare le fasi iniziale e finale del flusso:
 
    * **[!UICONTROL Fase punto di ingresso]** (obbligatorio) - Consente di designare una o più fasi di ingresso per l&#39;opportunità del gruppo di acquisto.
 
@@ -232,7 +232,7 @@ Quando il modello delle fasi di acquisto è in uno stato _Live_ (pubblicato), ag
 
 Per ogni interesse di soluzione esistente in cui si desidera associare il modello fasi gruppo di acquisto, aprire i dettagli relativi all&#39;interesse della soluzione e aggiungere il modello. Puoi anche aggiungere il modello alle proprietà quando [crei un interesse per la soluzione](./solution-interests.md#create-a-solution-interest).
 
-1. Selezionare la scheda _[!UICONTROL Interesse soluzione]_.
+1. Select la scheda _[!UICONTROL Interesse per la soluzione]_.
 
 1. Utilizzare uno dei metodi seguenti per aprire le proprietà per l&#39;interesse della soluzione che si desidera modificare:
 
@@ -241,9 +241,9 @@ Per ogni interesse di soluzione esistente in cui si desidera associare il modell
 
    ![Menu Altro interesse soluzione](assets/solution-interests-more-menu.png){width="500" zoomable="no"}
 
-1. Selezionare il **[!UICONTROL modello fase gruppo acquisti]** per utilizzare la progressione fase gruppo acquisti (facoltativo).
+1. Select il **[!UICONTROL modello fase gruppo acquisti]** per utilizzare la progressione fase gruppo acquisti (facoltativo).
 
-   ![Selezionare il modello fasi gruppi di acquisto per l&#39;interesse della soluzione](assets/solution-interest-edit-buying-group-stages-model.png){width="700" zoomable="yes"}
+   ![Select il modello delle fasi dei gruppi di acquisto per l&#39;interesse della soluzione](assets/solution-interest-edit-buying-group-stages-model.png){width="700" zoomable="yes"}
 
 1. Se necessario, modificare l&#39;impostazione **[!UICONTROL Aggiorna gruppi di acquisto esistenti]**.
 
@@ -345,7 +345,7 @@ Utilizzando un [nodo azione account](../journeys/action-nodes.md#add-an-account-
 
    * Per **[!UICONTROL Azione sugli account]**, selezionare **[!UICONTROL Aggiorna fase gruppo acquisti]**.
 
-   * Per **[!UICONTROL Seleziona interesse soluzione]**, selezionane uno associato al modello di fasi del gruppo di acquisto.
+   * Per **[!UICONTROL Interesse per la soluzione Select]**, selezionarne uno associato al modello di fasi del gruppo di acquisto.
 
    * Per **[!UICONTROL Nuova fase]**, selezionare la fase per la transizione dell&#39;account.
 
@@ -367,7 +367,7 @@ Utilizza l’occorrenza di una modifica della fase del gruppo di acquisto per sp
 
 1. Nelle proprietà del nodo a destra, scegliere **[!UICONTROL Account]** per il tipo di evento.
 
-1. Per **[!UICONTROL Seleziona evento account]**, scegli **[!UICONTROL Modifica in fase gruppo acquisti]**.
+1. Per **[!UICONTROL evento account Select]**, scegli **[!UICONTROL Modifica in fase gruppo acquisti]**.
 
 1. Fai clic su **[!UICONTROL Modifica evento]** e definisci i dettagli dell&#39;evento.
 
@@ -387,4 +387,4 @@ Utilizza l’occorrenza di una modifica della fase del gruppo di acquisto per sp
 
 ## Video di panoramica
 
->[!VIDEO](https://video.tv.adobe.com/v/3448702/?captions=ita&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3509253/?learn=on)
