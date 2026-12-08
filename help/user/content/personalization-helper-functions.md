@@ -1695,7 +1695,7 @@ In questa sintassi, `key` fa riferimento al nome dei metadati e `value` sono i m
 
 **Come funziona**
 
-Seleziona qualsiasi elemento dal contenuto del canale all&#39;interno di una campagna o di un percorso e, utilizzando l&#39;editor di personalizzazione, aggiungi l&#39;helper `executionMetadata` a questo elemento.
+Select qualsiasi elemento dal contenuto del canale all&#39;interno di una campagna o di un percorso e, utilizzando l&#39;editor di personalizzazione, aggiungi l&#39;helper `executionMetadata` a questo elemento.
 
 >[!NOTE]
 >
