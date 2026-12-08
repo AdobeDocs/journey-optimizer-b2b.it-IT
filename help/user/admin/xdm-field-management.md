@@ -30,13 +30,11 @@ topic_v2:
     internal-label: Administration
 autotag-review: 2026-03-27T22:30:01.860Z
 TQID: https://experienceleague.adobe.com/csxH8-xWFB4SJT7s5Omra8tNnz4VsiJuNr3Ujzt-YC4
-source-git-commit: d7237ad4dfb17b8177315d942bb273422153ce23
+source-git-commit: d2a9548d3dd6c9b5e7b372399585d9586afe2091
 workflow-type: tm+mt
-source-wordcount: 1140
-ht-degree: 70%
-
+source-wordcount: '1327'
+ht-degree: 61%
 ---
-
 # Gestione dei campi XDM
 
 I campi Experience Data Model (XDM) sono elementi dello schema che forniscono dati all&#39;applicazione [!DNL Journey Optimizer B2B Edition]. Utilizza i campi XDM come filtri e vincoli nei nodi di percorso, nei gruppi di acquisto e per le funzioni di contenuto, come la personalizzazione delle e-mail e il contenuto condizionale.
@@ -57,6 +55,25 @@ Gli amministratori che conoscono XDM e collaborano con data engineer o con le pa
 
    * Utilizza la scheda **[!UICONTROL Eventi]** per [selezionare eventi esperienza AEP specifici e i campi associati](./configure-aep-events.md) da utilizzare per i nodi evento di percorso.
 
+## Tipi di campi supportati e limiti {#field-types-limits}
+
+[!DNL Journey Optimizer B2B Edition] associa ogni campo XDM selezionato a un tipo di campo compatibile. Il tipo di destinazione può avere un limite più stretto rispetto allo schema XDM. Ad esempio, un campo stringa XDM non ha un limite di lunghezza predefinito, ma [!DNL Journey Optimizer B2B Edition] limita i valori stringa a 255 o 2.000 caratteri.
+
+Nella tabella seguente sono elencati i tipi XDM supportati e i limiti che si applicano ai relativi valori:
+
+| Tipo XDM | Tipo di Journey Optimizer B2B Edition | Limite |
+| --- | --- | --- |
+| Stringa | Stringa | 255 caratteri per [campi XDM predefiniti](./field-mapping.md). 2.000 caratteri per altri campi gestiti. |
+| Numero (doppio) | Mobile | I valori decimali potrebbero essere arrotondati. |
+| Intero, lungo, breve, byte | Intero | da -2.147.483.648 a 2.147.483.647 |
+| Booleano | Booleano | `true` o `false` |
+| Data | Data | Da 1000 a 9999 anni |
+| Data e ora | Data e ora | Da 1000 a 9999 anni |
+
+I tipi di oggetto, mappa e array non sono supportati. I campi enum utilizzano il limite del relativo tipo sottostante. Ad esempio, un campo enum stringa utilizza il limite stringa.
+
+Per gli attributi di stringa personalizzati di una persona, vengono tagliati valori superiori a 2.000 caratteri. La sincronizzazione di account e opportunità rifiuta i valori oltre il limite con errore 610.
+
 ## Selezioni campi
 
 >[!IMPORTANT]
@@ -65,6 +82,7 @@ Gli amministratori che conoscono XDM e collaborano con data engineer o con le pa
 
 Per effettuare le selezioni dei campi, attenersi alla seguente linea guida:
 
+* Solo i campi di Select con [tipi di campo supportati](#field-types-limits) e accertati che i relativi valori rimangano entro i limiti per ogni tipo.
 * Puoi aggiungere nuovi campi solo dopo che uno schema è utilizzato in un percorso.
 * L’eliminazione, la ridenominazione o la modifica dei tipi di campo possono causare problemi di funzionalità del percorso. Presta attenzione durante la manipolazione degli schemi.
 * Non rinominare o eliminare schemi o modificare le chiavi negli schemi relazionali.
@@ -101,7 +119,7 @@ Per selezionare i campi dallo schema di unione, fai clic sul nome della classe p
 
 Quando si sceglie **[!UICONTROL Campi gestiti]**, nella finestra di dialogo _Seleziona campi_ sono elencati tutti i campi configurabili.
 
-1. Seleziona fino a 100 campi per ogni schema XDM.
+1. Select fino a 100 campi per ogni schema XDM.
 
    Utilizza il campo _[!UICONTROL Ricerca]_ per filtrare l&#39;elenco visualizzato in base al nome. Utilizza il cursore **[!UICONTROL Mostra solo campi selezionati]** per rivedere le selezioni correnti.
 
@@ -113,7 +131,7 @@ Quando si sceglie **[!UICONTROL Campi gestiti]**, nella finestra di dialogo _Sel
 
 Per scegliere quali campi modificare tramite **[!UICONTROL Aggiorna profilo account]** o **[!UICONTROL Aggiorna profilo persona]** azioni di percorso, impostare i campi aggiornabili.
 
-Prima di configurare i campi aggiornabili, questi devono trovarsi in un set di dati personalizzato. Per una descrizione dettagliata del flusso di lavoro del set di dati personalizzato, consulta [Creare set di dati e acquisire dati](https://experienceleague.adobe.com/it/docs/journey-optimizer-learn/tutorials/data-management/create-datasets-and-ingest-data#){target="_blank"} e utilizzare l&#39;opzione **[!UICONTROL Creare set di dati dallo schema]**. Questo set di dati viene utilizzato per isolare i campi aggiornabili. Tutti i campi aggiornabili devono essere in questo set di dati.
+Prima di configurare i campi aggiornabili, questi devono trovarsi in un set di dati personalizzato. Per una descrizione dettagliata del flusso di lavoro del set di dati personalizzato, consulta [Creare set di dati e acquisire dati](https://experienceleague.adobe.com/en/docs/journey-optimizer-learn/tutorials/data-management/create-datasets-and-ingest-data#){target="_blank"} e utilizzare l&#39;opzione **[!UICONTROL Creare set di dati dallo schema]**. Questo set di dati viene utilizzato per isolare i campi aggiornabili. Tutti i campi aggiornabili devono essere in questo set di dati.
 
 >[!IMPORTANT]
 >
@@ -134,7 +152,7 @@ Crea un set di dati per Profilo individuale e un altro per Account aziendale. Se
 
 ### Schemi relazionali
 
-Gli schemi relazionali consentono di creare classi di dati personalizzate. Con l’accesso a più set di dati, puoi creare classi personalizzate in base alle tue esigenze di dati. Utilizza [schemi relazionali](https://experienceleague.adobe.com/it/docs/experience-platform/xdm/schema/relational#) per le entità aziendali, ad esempio acquisti, licenze e registrazioni di eventi, nelle decisioni di percorso e nella personalizzazione delle e-mail. Puoi selezionare fino a 20 schemi e fino a 50 campi per schema.
+Gli schemi relazionali consentono di creare classi di dati personalizzate. Con l’accesso a più set di dati, puoi creare classi personalizzate in base alle tue esigenze di dati. Utilizza [schemi relazionali](https://experienceleague.adobe.com/en/docs/experience-platform/xdm/schema/relational#) per le entità aziendali, ad esempio acquisti, licenze e registrazioni di eventi, nelle decisioni di percorso e nella personalizzazione delle e-mail. Puoi selezionare fino a 20 schemi e fino a 50 campi per schema.
 
 Sono disponibili diverse funzioni che supportano l’utilizzo degli schemi e dei campi relazionali configurati:
 
