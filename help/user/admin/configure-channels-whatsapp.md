@@ -92,7 +92,7 @@ Completa le seguenti attività:
    * **[!UICONTROL Token API]** - Immetti il token API. Per informazioni, consultare la [documentazione di Meta](https://developers.facebook.com/blog/post/2022/12/05/auth-tokens/).
    * **[!UICONTROL ID account aziendale]** - Inserisci il numero univoco relativo al tuo portfolio aziendale. Per informazioni, consultare la [documentazione di Meta](https://www.facebook.com/business/help/1181250022022158?id=180505742745347).
 
-   ![Credenziali API impostazioni WhatsApp &#x200B;](./assets/config-whatsapp-channels-api-credentials.png){width="500" zoomable="yes"}
+   ![Credenziali API impostazioni WhatsApp ](./assets/config-whatsapp-channels-api-credentials.png){width="500" zoomable="yes"}
 
 1. Fai clic su **[!UICONTROL Continua]**.
 
@@ -100,7 +100,7 @@ Completa le seguenti attività:
 
    ![Credenziali API impostazioni WhatsApp seleziona account aziendale](./assets/config-whatsapp-channels-api-credentials-details.png){width="500" zoomable="yes"}
 
-1. Seleziona **[!UICONTROL Nome mittente]** da utilizzare per l&#39;invio di messaggi WhatsApp.
+1. Select **[!UICONTROL Nome mittente]** da utilizzare per l&#39;invio di messaggi WhatsApp.
 
    Le impostazioni del numero di telefono vengono compilate automaticamente:
 
@@ -153,7 +153,7 @@ do we have advanced logs? How are they enabled?
 >[!CONTEXTUALHELP]
 >id="ajo_b2b_admin_whatsapp-webhook-inbound-keyword"
 >title="Immettere le parole chiave"
->abstract="Puoi definire parole chiave per attivare risposte automatiche specifiche in base al testo digitato dagli utenti. Le parole chiave non fanno distinzione tra maiuscole e minuscole, ad esempio, interruzione e INTERRUZIONE vengono trattate allo stesso modo."
+>abstract="Puoi definire parole chiave per attivare risposte automatiche specifiche in base al testo digitato dagli utenti. Le parole chiave non sono soggette a distinzione maiuscole/minuscole, ad esempio, interruzione e INTERRUZIONE vengono trattate allo stesso modo."
 
 >[!CONTEXTUALHELP]
 >id="ajo_b2b_admin-whatsapp-webhook-webhook-url"
@@ -254,7 +254,7 @@ Una configurazione del canale definisce le impostazioni di consegna utilizzate p
    >
    >Il nome deve iniziare con una lettera (A-Z) e può contenere solo caratteri alfanumerici, trattini bassi (`_`), punti (`.`) e trattini (`-`).
 
-1. Per **[!UICONTROL Selezionare il canale]**, scegliere `WhatsApp`.
+1. Per **[!UICONTROL canale Select]**, scegliere `WhatsApp`.
 
    <!-- 1. For **[!UICONTROL Marketing action]**, select one or more marketing actions to associate consent policies with this configuration. -->
 

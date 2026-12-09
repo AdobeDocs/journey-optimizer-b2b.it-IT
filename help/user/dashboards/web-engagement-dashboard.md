@@ -34,7 +34,7 @@ topic_v2:
 source-git-commit: 33d5362f38ad8230c124c787ec99f70ce63447c4
 workflow-type: tm+mt
 source-wordcount: '605'
-ht-degree: 9%
+ht-degree: 13%
 ---
 # Dashboard di coinvolgimento web
 
@@ -87,7 +87,7 @@ Questa tabella mostra le prime 10 pagine web più visualizzate, per aiutarti a i
 >[!CONTEXTUALHELP]
 >id="ajo-b2b_web_engagement_page_views_by_region"
 >title="Visualizzazioni pagina per area geografica dell’account"
->abstract="I conteggi delle visualizzazioni di pagina per area geografica degli account associati attivamente."
+>abstract="Conteggi delle visualizzazioni pagina per area geografica degli account associati attivamente."
 
 Questa visualizzazione mostra i conteggi delle visualizzazioni di pagina per area conto per le visualizzazioni con un’associazione di account attiva. Utilizzala per confrontare le attività web tra aree geografiche. Passa il puntatore del mouse su una barra del grafico per visualizzare i dettagli seguenti:
 
@@ -101,7 +101,7 @@ Questa visualizzazione mostra i conteggi delle visualizzazioni di pagina per are
 >[!CONTEXTUALHELP]
 >id="ajo-b2b_web_engagement_page_views_by_industry"
 >title="Visualizzazioni pagina per settore account"
->abstract="I conteggi delle visualizzazioni di pagina in base alla classificazione di settore degli account associati attivamente."
+>abstract="Conteggi delle visualizzazioni pagina in base alla classificazione di settore degli account associati attivamente."
 
 Questa visualizzazione mostra i conteggi delle visualizzazioni di pagina per settore di account per le visualizzazioni con un’associazione di account attiva. Utilizzala per confrontare le attività web tra i vari settori. Passa il puntatore del mouse su una barra del grafico per visualizzare i dettagli seguenti:
 
